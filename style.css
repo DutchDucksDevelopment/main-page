@@ -1,14 +1,14 @@
 :root {
     --bg: #0a0e14;
     --window: #11151c;
-    --bar: #1a1f2b;
     --accent: #4ade80;
     --blue: #57c7ff;
     --purple: #c792ea;
     --yellow: #ffcb6b;
     --text: #d6deeb;
     --muted: #6b7a90;
-    --red: #ff5f56;
+    --bar: #2f2f2f;
+    --ubuntu-orange: #e95420;
     --radius: 10px;
     --font: "Cascadia Code", "JetBrains Mono", "Fira Code", "SF Mono", Consolas, "Courier New", monospace;
 }
@@ -46,25 +46,47 @@ body {
 .terminal-bar {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.6rem;
     background: var(--bar);
-    padding: 0.75rem 1rem;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid rgba(233, 84, 32, 0.3);
 }
 
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
+.logo {
+    width: 18px;
+    height: 18px;
+    color: var(--ubuntu-orange);
+    flex-shrink: 0;
 }
-
-.dot.red { background: var(--red); }
-.dot.yellow { background: var(--yellow); }
-.dot.green { background: var(--accent); }
 
 .terminal-title {
-    margin-left: auto;
-    font-size: 0.8rem;
+    flex: 1;
+    text-align: center;
+    font-size: 0.85rem;
     color: var(--muted);
+}
+
+.window-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    flex-shrink: 0;
+}
+
+.btn {
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--muted);
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.btn:hover {
+    color: var(--text);
+}
+
+.btn.close:hover {
+    color: var(--ubuntu-orange);
 }
 
 .terminal-body {
