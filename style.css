@@ -109,7 +109,7 @@ body {
 .path { color: var(--blue); }
 
 .cmd {
-    color: var(--text);
+    color: var(--muted);
 }
 
 h1 {
@@ -177,7 +177,7 @@ pre::before {
     font: inherit;
     font-size: 0.85rem;
     line-height: 1.3;
-    color: var(--text);
+    color: var(--muted);
     caret-color: transparent;
     padding: 0;
     margin: 0 0 0 0.4rem;
