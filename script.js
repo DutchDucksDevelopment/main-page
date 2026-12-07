@@ -35,8 +35,13 @@ function onKey(e) {
     }
     else if (command.trim() === 'python3 helloworld.py') {
         print("Hello world!")
-    }
-    else {
+    } else if (command.trim() === 'cat whoami.txt') {
+		terminalBody.insertAdjacentHTML('beforeend', '<h1>Dutch Ducks Development</h1><p class="alias">Aka R0binH00d</p>')
+	} else if (command.trim() === 'cat mission.txt') {
+		terminalBody.insertAdjacentHTML('beforeend', '<pre>A developer interested in making ad-free open-source websites</pre>')
+	} else if (command.trim() === 'cat projects.txt') {
+		terminalBody.insertAdjacentHTML('beforeend', '<pre><a href="beaconlauncher.r0binh00d.online">beaconlauncher.r0binh00d.online</a>: A launcher for Eaglercraft containing 140+ versions</pre><pre><a href="beaconlauncher.r0binh00d.online">local-llms-ai.pages.dev</a>: An AI chat site that runs completely in your browser</pre>')
+	} else {
 		print("Command not found")
 	}
 
