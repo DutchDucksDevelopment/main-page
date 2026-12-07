@@ -112,6 +112,25 @@ body {
     color: var(--muted);
 }
 
+.output {
+    font-size: 0.85rem;
+    color: var(--text);
+    margin: 0.4rem 0;
+    padding-left: 1.1rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+a:hover {
+    background: var(--text);
+    color: var(--window);
+    text-decoration: none;
+}
+
 h1 {
     font-size: clamp(1.3rem, 4.5vw, 2rem);
     font-weight: 700;
