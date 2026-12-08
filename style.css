@@ -33,6 +33,10 @@ body {
     padding: 1.5rem;
 }
 
+body:has(.terminal.is-fullscreen) {
+    padding: 0;
+}
+
 .terminal {
     background: var(--window);
     border: 1px solid #232b3b;
@@ -41,6 +45,14 @@ body {
     max-width: 640px;
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
     overflow: hidden;
+}
+
+.terminal.is-fullscreen {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    height: 100vh;
+    border-radius: 0;
 }
 
 .terminal-bar {
@@ -105,6 +117,17 @@ body {
     margin-top: 0;
 }
 
+.addedprompt {
+    position: relative;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.75rem 0 0.4rem;
+}
+
+.addedprompt:first-child {
+    margin-top: 0;
+}
+
 .user { color: var(--accent); }
 .path { color: var(--blue); }
 
@@ -150,6 +173,17 @@ h1::before {
 }
 
 .alias::before {
+    content: "// ";
+    color: var(--muted);
+}
+
+.addedalias {
+    color: var(--yellow);
+    font-size: 1rem;
+    margin: 0.25rem 0 0.5rem;
+}
+
+.addedalias::before {
     content: "// ";
     color: var(--muted);
 }
